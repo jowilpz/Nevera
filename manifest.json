@@ -1,0 +1,17 @@
+{
+  "name": "Mi Nevera",
+  "short_name": "Nevera",
+  "description": "Escanea la comida que compras y mira qué caduca primero.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#e4f1fb",
+  "theme_color": "#0b3a53",
+  "lang": "es",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
